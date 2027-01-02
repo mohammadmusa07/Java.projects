@@ -18,7 +18,6 @@ public class RockPaperScissor {
             for (int i = 0; i < moves.length; i++) {
                 System.out.println(moves[i] + " ");
             }
-            if (sc.hasNextInt()){
             int input = sc.nextInt();
             if (input > 0 && input < 4) {
                 String playerInput = moves[input - 1];
@@ -44,14 +43,16 @@ public class RockPaperScissor {
             }
             System.out.println("DO YOU WANT TO PLAY AGAIN ? (Y/N) ");
             wantsToPlayAgain = sc.next().toUpperCase().charAt(0);
-            if (wantsToPlayAgain != 'Y' || wantsToPlayAgain != 'N') {
+            if (wantsToPlayAgain != 'Y' && wantsToPlayAgain != 'N') {
                 System.out.println("INVALID INPUT");
             }
 
         } while (wantsToPlayAgain == 'Y');
         System.out.print("YOU WON " + won + " TIMES ");
         System.out.print(", LOST " + lost + " TIMES ");
-        System.out.println("AND THE MATCH TIED " + tied + "");
+        System.out.println("AND THE MATCH TIED " + tied + " TIMES");
+        System.out.println();
+        System.out.println("THANKYOU FOR PLAYING");
         sc.close();
     }
 }
